@@ -1,0 +1,106 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-black: #000000;
+  --color-white: #ffffff;
+  
+  --color-neo-bg: #FFFDF5;     /* cream / papel */
+  --color-neo-ink: #000000;    /* preto puro */
+  --color-neo-accent: #fe5800; /* laranja */
+  --color-neo-accent-hover: #ff5252;
+  --color-neo-secondary: #fe5800;
+  --color-neo-secondary-hover: #ffcf1a;
+  --color-neo-muted: #fe5800;
+  
+  --color-neo-shadow: #000000;
+  --color-neo-shadow-inverted: #FFFDF5;
+  --color-neo-halftone: rgba(0, 0, 0, 0.15);
+  --color-neo-grid: rgba(0, 0, 0, 0.1);
+}
+
+.dark {
+  --color-black: #ffffff;
+  --color-white: #1a1f26;      /* dark container background */
+  
+  --color-neo-bg: #0c0f12;     /* deep dark background */
+  --color-neo-ink: #ffffff;    /* white text */
+  --color-neo-accent: #015185; /* brand blue */
+  --color-neo-accent-hover: #026bb0;
+  --color-neo-secondary: #015185;
+  --color-neo-secondary-hover: #026bb0;
+  --color-neo-muted: #015185;
+  
+  --color-neo-shadow: #ffffff;
+  --color-neo-shadow-inverted: #0c0f12;
+  --color-neo-halftone: rgba(255, 255, 255, 0.1);
+  --color-neo-grid: rgba(255, 255, 255, 0.05);
+}
+
+@layer base {
+  * {
+    @apply border-black;
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-neo-bg text-neo-ink font-display font-bold;
+  }
+  ::selection {
+    @apply bg-neo-accent text-neo-ink;
+  }
+}
+
+@layer utilities {
+  /* Texto com contorno vazado — usado nos headlines de destaque */
+  .text-outline {
+    -webkit-text-stroke: 2px var(--color-black);
+    color: transparent;
+  }
+  .text-outline-white {
+    -webkit-text-stroke: 2px var(--color-white);
+    color: transparent;
+  }
+
+  /* Textura de pontos (halftone) */
+  .bg-halftone {
+    background-image: radial-gradient(var(--color-neo-halftone) 1.5px, transparent 1.5px);
+    background-size: 20px 20px;
+  }
+  .bg-halftone-white {
+    background-image: radial-gradient(var(--color-neo-bg) 1.5px, transparent 1.5px);
+    background-size: 20px 20px;
+  }
+
+  /* Papel quadriculado */
+  .bg-grid {
+    background-size: 40px 40px;
+    background-image: linear-gradient(to right, var(--color-neo-grid) 1px, transparent 1px),
+      linear-gradient(to bottom, var(--color-neo-grid) 1px, transparent 1px);
+  }
+
+  /* Botão: efeito de "pressionar" mecânico */
+  .btn-press {
+    @apply transition-transform duration-100 ease-mech active:translate-x-[3px] active:translate-y-[3px] active:shadow-none;
+  }
+
+  /* Ocultar barra de rolagem */
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;  /* IE and Edge */
+    scrollbar-width: none;  /* Firefox */
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-spin-slow,
+  .animate-marquee,
+  .animate-bounce,
+  .animate-pulse {
+    animation: none !important;
+  }
+}
