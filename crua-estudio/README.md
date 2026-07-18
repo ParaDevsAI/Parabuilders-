@@ -1,4 +1,4 @@
-# CRUA — Landing page
+# Parabuilders Site
 
 Landing page institucional para o estúdio criativo **CRUA**, construída em
 Next.js (App Router) + TypeScript + Tailwind, no estilo **neo-brutalista**.
