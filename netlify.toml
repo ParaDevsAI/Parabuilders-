@@ -1,0 +1,6 @@
+[build]
+  base = "crua-estudio"
+  command = "next build"
+
+[[plugins]]
+  package = "@netlify/plugin-nextjs"
