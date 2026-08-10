@@ -1,5 +1,6 @@
 [build]
   base = "crua-estudio"
+  publish = ".next"
   command = "next build"
 
 [[plugins]]
