@@ -1,23 +1,23 @@
 const testimonials = [
   {
     quote:
-      "Escrever feedbacks de clientes e criadores de conteúdo aqui dentro",
-    name: "Marina Alves",
-    role: "Fundadora, Ferro Velho Café",
+      "Adoro o time da Parabuilders, foram ótimos parceiros e entenderam no detalhe o que a gente precisava e quais eram as métricas que importavam pra gente.",
+    name: "João Ferreira",
+    role: "CEO, Picnic",
     rotate: "-rotate-1",
   },
   {
     quote:
-      "Escrever feedbacks de clientes e criadores de conteúdo aqui dentro",
-    name: "Diego Souza",
-    role: "CMO, Selva Cosmética",
+      "Gosto do trabalho deles, são profissionais e compromissados com o resultado, além de sempre entregar qualidade e ir além da expectativa",
+    name: "André",
+    role: "Leader Latam, MEXC",
     rotate: "rotate-2",
   },
   {
     quote:
-      "Escrever feedbacks de clientes e criadores de conteúdo aqui dentro",
-    name: "Bianca Ferreira",
-    role: "Diretora, Ateliê Concreto",
+      "Realizar campanha com eles é muito bom, são extremamente profissionais, pois entendem o que o cliente precisa em sua necessidade",
+    name: "Yonw",
+    role: "Bitget Wallet and BullX",
     rotate: "-rotate-2",
   },
 ];

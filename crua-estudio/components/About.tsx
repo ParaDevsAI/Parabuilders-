@@ -33,13 +33,13 @@ export function About() {
           {stats.map((stat, i) => (
             <div
               key={stat.label}
-              className={`border-4 border-neo-bg bg-neo-ink p-5 shadow-neo-sm-white md:p-6 ${i % 2 === 0 ? "-rotate-1" : "rotate-1"
+              className={`border-4 border-neo-bg bg-neo-accent text-neo-ink p-5 shadow-neo-sm-white md:p-6 ${i % 2 === 0 ? "-rotate-1" : "rotate-1"
                 }`}
             >
               <div className="text-4xl font-bold tracking-tighter md:text-5xl">
                 {stat.number}
               </div>
-              <div className="mt-1 text-xs font-bold uppercase tracking-widest text-neo-bg/70 md:text-sm">
+              <div className="mt-1 text-xs font-bold uppercase tracking-widest text-neo-ink/70 md:text-sm">
                 {stat.label}
               </div>
             </div>
