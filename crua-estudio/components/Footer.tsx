@@ -1,3 +1,5 @@
+import Link from "next/link";
+
 const socials = [
   { label: "Instagram", href: "https://instagram.com/parabuildersio" },
   { label: "LinkedIn", href: "https://linkedin.com/company/parabuilders" },
@@ -9,9 +11,12 @@ export function Footer() {
   return (
     <footer className="bg-neo-secondary px-6 py-12">
       <div className="mx-auto flex max-w-7xl flex-col gap-8 md:flex-row md:items-center md:justify-between">
-        <div className="border-4 border-black bg-neo-bg px-3 py-1.5 text-lg font-black uppercase tracking-tighter shadow-neo-sm w-fit">
+        <Link
+          href="/"
+          className="border-4 border-black bg-neo-bg px-3 py-1.5 text-lg font-black uppercase tracking-tighter shadow-neo-sm w-fit transition-transform hover:-translate-y-0.5"
+        >
           Parabuilders
-        </div>
+        </Link>
 
         <nav className="flex flex-wrap gap-3">
           {socials.map((s) => (

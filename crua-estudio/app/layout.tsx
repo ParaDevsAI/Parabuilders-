@@ -10,6 +10,7 @@ const spaceGrotesk = Space_Grotesk({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://parabuilders.io"),
   title: "Parabuilders",
   description:
     "A Parabuilders existe para conectar criadores, comunidades e empresas.",
