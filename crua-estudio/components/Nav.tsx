@@ -7,6 +7,9 @@ import { Menu, X, Sun, Moon } from "lucide-react";
 import { Button } from "./ui/Button";
 import { cn } from "@/lib/utils";
 
+// Formulário de cadastro dos criadores (app separado).
+const FORM_URL = "https://parabuilders-forms.vercel.app/cadastro";
+
 const rawLinks = [
   { anchor: "sobre", label: "Sobre" },
   { anchor: "portfolio", label: "Portfólio" },
@@ -109,15 +112,9 @@ export function Nav() {
           <Button
             size="md"
             className="ml-2"
-            onClick={() => {
-              if (isHome) {
-                document.getElementById("contato")?.scrollIntoView({ behavior: "smooth" });
-              } else {
-                window.location.href = "/#contato";
-              }
-            }}
+            onClick={() => window.open(FORM_URL, "_blank", "noopener,noreferrer")}
           >
-            Acesse a plataforma
+            Preencha o formulário
           </Button>
           <button
             onClick={toggleTheme}
@@ -184,14 +181,10 @@ export function Nav() {
             className="w-full"
             onClick={() => {
               setOpen(false);
-              if (isHome) {
-                document.getElementById("contato")?.scrollIntoView({ behavior: "smooth" });
-              } else {
-                window.location.href = "/#contato";
-              }
+              window.open(FORM_URL, "_blank", "noopener,noreferrer");
             }}
           >
-            Acesse a plataforma
+            Preencha o formulário
           </Button>
         </nav>
       </div>
